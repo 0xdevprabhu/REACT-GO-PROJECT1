@@ -1,0 +1,207 @@
+/* General Base Structural Configurations */
+.home-page-container {
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0f0f15; /* Absolute deep dark layout mode space */
+  min-height: calc(100vh - 70px);
+  overflow-x: hidden;
+}
+
+/* ==========================================================================
+   Hero Banner Area Layout Design Style rules
+   ========================================================================== */
+.hero-banner-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 2rem;
+  text-align: center;
+  background: radial-gradient(circle at top right, rgba(100, 108, 255, 0.12), transparent 50%),
+              radial-gradient(circle at bottom left, rgba(15, 15, 21, 1), #13131c);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.hero-content-wrapper {
+  max-width: 850px;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.hero-primary-heading {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  margin-bottom: 1.5rem;
+}
+
+.hero-gradient-text {
+  background: linear-gradient(45deg, #646cff, #9097ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-supporting-text {
+  font-size: 1.2rem;
+  color: #a0a0b0;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+  padding: 0 1rem;
+}
+
+.hero-action-buttons {
+  display: flex;
+  gap: 1.2rem;
+  justify-content: center;
+}
+
+/* Call to Action Controls Custom Styles */
+.primary-cta-btn {
+  background-color: #646cff;
+  color: #ffffff;
+  border: none;
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 0.85rem 2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+  box-shadow: 0 4px 15px rgba(100, 108, 255, 0.3);
+}
+
+.primary-cta-btn:hover {
+  background-color: #535bf2;
+  transform: translateY(-2px);
+}
+
+.secondary-cta-btn {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 0.85rem 2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.secondary-cta-btn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* ==========================================================================
+   Features Showcase Grid Rules Layout
+   ========================================================================== */
+.store-features-section {
+  padding: 5rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-header-center {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.section-main-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.section-subtitle {
+  color: #808090;
+  font-size: 1.05rem;
+}
+
+.features-card-grid-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.feature-item-card {
+  background-color: #14141f; /* Secondary elevation grid layout background color */
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.feature-item-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(100, 108, 255, 0.3);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.feature-icon-wrapper {
+  font-size: 2.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.feature-card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #ffffff;
+}
+
+.feature-card-description {
+  color: #888899;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Structural Animation Framework */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================================================
+   Mobile Responsive Adaptations (Responsive Breakpoints)
+   ========================================================================== */
+@media screen and (max-width: 992px) {
+  .features-card-grid-wrapper {
+    grid-template-columns: repeat(2, 1fr); /* Tablets view updates grid columns to 2 columns */
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .hero-primary-heading {
+    font-size: 2.4rem;
+  }
+  
+  .hero-supporting-text {
+    font-size: 1.05rem;
+  }
+
+  .hero-action-buttons {
+    flex-direction: column; /* Small smartphones change call to action stacked view blocks */
+    gap: 0.8rem;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .primary-cta-btn, .secondary-cta-btn {
+    width: 100%;
+    padding: 0.75rem 0;
+  }
+
+  .features-card-grid-wrapper {
+    grid-template-columns: 1fr; /* Mobile phone standard single column layouts stack */
+    gap: 1.5rem;
+  }
+  
+  .store-features-section {
+    padding: 3.5rem 1rem;
+  }
+}

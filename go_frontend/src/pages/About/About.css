@@ -1,0 +1,210 @@
+/* Core About Page Main Containers */
+.about-page-container {
+  color: #ffffff;
+  background-color: #0f0f15;
+  min-height: calc(100vh - 70px);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding-bottom: 5rem;
+}
+
+/* ==========================================================================
+   Mission Section Styling Rules
+   ========================================================================== */
+.about-intro-section {
+  padding: 6rem 2rem 4rem 2rem;
+  text-align: center;
+  background: linear-gradient(180deg, #13131c 0%, #0f0f15 100%);
+}
+
+.about-content-max-width {
+  max-width: 800px;
+  margin: 0 auto;
+  animation: fadeInUpAbout 0.7s ease-out;
+}
+
+.about-section-tag {
+  color: #646cff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.about-primary-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.5px;
+}
+
+.about-paragraph-text {
+  font-size: 1.15rem;
+  color: #a0a0b0;
+  line-height: 1.7;
+}
+
+/* ==========================================================================
+   Company Metrics Dashboard Data Cards Area
+   ========================================================================== */
+.company-metrics-grid-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: -2rem auto 5rem auto;
+  padding: 0 2rem;
+}
+
+.metric-data-card {
+  background-color: #14141f;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 2rem;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.metric-highlight-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #646cff;
+  margin-bottom: 0.5rem;
+}
+
+.metric-label-text {
+  color: #888899;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   Architecture Stack Matrix Component Configurations
+   ========================================================================== */
+.tech-architecture-showcase {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.architecture-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.architecture-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.architecture-subtitle {
+  color: #808090;
+  font-size: 1.05rem;
+}
+
+.tech-stack-cards-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.tech-node-card {
+  background-color: #11111a;
+  border-radius: 8px;
+  padding: 2.5rem 2rem;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Tech Focus Brand Borders Design Rules */
+.react-brand-border { border-top: 4px solid #61dafb; }
+.go-brand-border { border-top: 4px solid #00add8; }
+.postgres-brand-border { border-top: 4px solid #336791; }
+
+.tech-node-card:hover {
+  transform: translateY(-4px);
+  background-color: #14141f;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.tech-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+}
+
+/* Individual Tech Badge Color Configurations */
+.react-badge-color { background-color: rgba(97, 218, 251, 0.1); color: #61dafb; }
+.go-badge-color { background-color: rgba(0, 173, 216, 0.1); color: #00add8; }
+.postgres-badge-color { background-color: rgba(51, 103, 145, 0.1); color: #336791; }
+
+.tech-node-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  margin-top: 0.5rem;
+}
+
+.tech-node-description {
+  color: #888899;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Custom CSS Frame Key Animation Rules */
+@keyframes fadeInUpAbout {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================================================
+   Mobile Adaptive Query Layout Boundaries (Responsive Rules)
+   ========================================================================== */
+@media screen and (max-width: 992px) {
+  .company-metrics-grid-section,
+  .tech-stack-cards-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .company-metrics-grid-section {
+    margin-top: 0;
+    margin-bottom: 4rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .about-primary-title {
+    font-size: 2rem;
+  }
+
+  .about-paragraph-text {
+    font-size: 1.05rem;
+  }
+
+  .company-metrics-grid-section,
+  .tech-stack-cards-row {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .about-intro-section {
+    padding: 4rem 1rem 3rem 1rem;
+  }
+
+  .tech-architecture-showcase {
+    padding: 0 1rem;
+  }
+}

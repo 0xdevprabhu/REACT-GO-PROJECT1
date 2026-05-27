@@ -1,0 +1,210 @@
+/* Contact Base Page Containers styling rules */
+.contact-page-container {
+  color: #ffffff;
+  background-color: #0f0f15;
+  min-height: calc(100vh - 70px);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+}
+
+/* Structural Split Row Container configuration settings */
+.contact-layout-split-wrapper {
+  max-width: 1100px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 50-50 Symmetric Split Columns on Desktops */
+  gap: 4rem;
+  background-color: #13131c; /* Container card encapsulation grid elements color background */
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: 16px;
+  padding: 3.5rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  animation: fadeInContactLayout 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ==========================================================================
+   Left Side Information Panel Design Attributes
+   ========================================================================== */
+.contact-details-info-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-badge-indicator {
+  color: #646cff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 1rem;
+}
+
+.contact-panel-main-heading {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.5px;
+}
+
+.contact-panel-brief-desc {
+  color: #a0a0b5;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 3rem;
+}
+
+/* Internal Information rows layouts stack */
+.contact-meta-communication-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.meta-communication-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.meta-communication-icon {
+  font-size: 1.5rem;
+  background-color: rgba(100, 108, 255, 0.1);
+  padding: 0.5rem;
+  border-radius: 6px;
+  line-height: 1;
+}
+
+.meta-communication-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: #ffffff;
+}
+
+.meta-communication-text {
+  color: #888899;
+  font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   Right Side Input Form Elements Design Attributes
+   ========================================================================== */
+.contact-input-form-panel {
+  background-color: #181826; /* Elevated inner frame element background styling configuration */
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 2.5rem;
+  border-radius: 12px;
+}
+
+.contact-interactive-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-input-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-element-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #a0a0b0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Interactive Raw Fields Controls Structure Styling Rules */
+.form-text-input-control,
+.form-textarea-input-control {
+  background-color: #11111a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  color: #ffffff;
+  font-size: 0.95rem;
+  outline: none;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.form-text-input-control:focus,
+.form-textarea-input-control:focus {
+  border-color: #646cff;
+  box-shadow: 0 0 0 2px rgba(100, 108, 255, 0.15);
+  background-color: #13131e;
+}
+
+/* Textarea specific resize settings block overrides */
+.form-textarea-input-control {
+  resize: vertical;
+}
+
+/* Transaction Execution Form Buttons Rules */
+.form-submit-action-btn {
+  background-color: #646cff;
+  color: #ffffff;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  margin-top: 0.5rem;
+  box-shadow: 0 4px 12px rgba(100, 108, 255, 0.2);
+}
+
+.form-submit-action-btn:hover {
+  background-color: #535bf2;
+}
+
+.form-submit-action-btn:active {
+  transform: scale(0.99);
+}
+
+/* CSS Core Animation Key Definitions */
+@keyframes fadeInContactLayout {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   Mobile Adaptive Responsive Layout Systems (Breakpoints)
+   ========================================================================== */
+@media screen and (max-width: 992px) {
+  .contact-layout-split-wrapper {
+    grid-template-columns: 1fr; /* Transforms to vertical stack alignment on tablets window sizes */
+    gap: 3rem;
+    padding: 2.5rem;
+  }
+  
+  .contact-panel-brief-desc {
+    margin-bottom: 2rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .contact-page-container {
+    padding: 1.5rem 1rem;
+  }
+
+  .contact-layout-split-wrapper {
+    padding: 1.5rem;
+    border-radius: 12px;
+  }
+
+  .contact-panel-main-heading {
+    font-size: 1.8rem;
+  }
+
+  .contact-input-form-panel {
+    padding: 1.5rem 1rem;
+  }
+}

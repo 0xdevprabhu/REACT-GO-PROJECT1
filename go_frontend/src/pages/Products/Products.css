@@ -1,0 +1,189 @@
+/* Products Page Main Base Configurations */
+.products-page-container {
+  color: #ffffff;
+  background-color: #0f0f15;
+  min-height: calc(100vh - 70px);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 4rem 2rem 6rem 2rem;
+}
+
+/* ==========================================================================
+   Header Banner Descriptions Layout Styling
+   ========================================================================== */
+.inventory-header-banner {
+  max-width: 800px;
+  margin: 0 auto 4rem auto;
+  text-align: center;
+  animation: fadeInInventoryHeader 0.6s ease-out;
+}
+
+.inventory-main-heading {
+  font-size: 2.6rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  letter-spacing: -0.5px;
+}
+
+.inventory-supporting-subtext {
+  color: #8a8a9e;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   Products Grid Matrix Layout Implementation
+   ========================================================================== */
+.inventory-grid-showcase {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 Column grid system on desktop monitors */
+  gap: 2.5rem;
+}
+
+/* Individual Card Structural Elements Design Rules */
+.inventory-item-card {
+  background-color: #14141f;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.inventory-item-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(100, 108, 255, 0.25);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* Top Badge Meta Row Rules */
+.card-top-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.inventory-category-tag {
+  background-color: rgba(100, 108, 255, 0.1);
+  color: #9097ff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.35rem 0.75rem;
+  border-radius: 4px;
+}
+
+.inventory-stock-indicator {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.in-stock-color { color: #4caf50; }
+.out-of-stock-color { color: #f44336; }
+
+/* Mid Card Core Text Rules */
+.inventory-item-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: #ffffff;
+}
+
+.inventory-item-brief-desc {
+  color: #a0a0b5;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  flex-grow: 1; /* Description fills blank areas neatly keeping layouts aligned */
+}
+
+/* ==========================================================================
+   Bottom Checkout Action Layout Area
+   ========================================================================== */
+.card-footer-checkout-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+  padding-top: 1.25rem;
+}
+
+.price-currency-amount {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Operational Transaction Button Controls Styles */
+.add-to-cart-action-btn {
+  background-color: #646cff;
+  color: #ffffff;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.add-to-cart-action-btn:hover:not(:disabled) {
+  background-color: #535bf2;
+}
+
+.add-to-cart-action-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Disabled Styles when Inventory Stack reads 0 */
+.add-to-cart-action-btn:disabled {
+  background-color: #242433;
+  color: #5a5a6e;
+  cursor: not-allowed;
+}
+
+/* Animation Frames Configuration Base */
+@keyframes fadeInInventoryHeader {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   Mobile Responsive Screen Handling Rules
+   ========================================================================== */
+@media screen and (max-width: 900px) {
+  .inventory-grid-showcase {
+    grid-template-columns: 1fr; /* Transforms to single column row grids on smaller screens */
+    gap: 2rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .products-page-container {
+    padding: 3rem 1rem 4rem 1rem;
+  }
+
+  .inventory-main-heading {
+    font-size: 2rem;
+  }
+
+  .inventory-item-card {
+    padding: 1.5rem;
+  }
+
+  .card-footer-checkout-row {
+    flex-direction: column; /* Small mobile layouts stack the pricing text above the buttons */
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .add-to-cart-action-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

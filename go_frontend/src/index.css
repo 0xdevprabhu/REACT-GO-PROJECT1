@@ -1,0 +1,42 @@
+/* Custom Global Variables Definition Reset Matrix */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Absolute Base Document Window Styling Framework */
+html, body {
+  background-color: #0f0f15; /* Prevents white flashes on route changing transitions */
+  color: #ffffff;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden; /* Restricts unexpected side layouts breaks on mobile devices views */
+}
+
+/* Base Link & Scrollbar Customizations */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Premium smooth custom track scrollbar elements design */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f0f15;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #242433;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #646cff; /* Highlights scrolling node track lines on hover focus */
+}
